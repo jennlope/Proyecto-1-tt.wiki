@@ -43,7 +43,9 @@ El sistema ofrece dos interfaces principales: **CLI** y **Dashboard**:
 * El usuario puede inspeccionar un archivo con el botón **Ver**, accediendo a la lista de bloques que lo componen y al DataNode correspondiente, con opción de descarga.
 
 # Arquitectura del Sistema
-El sistema está compuesto por un NameNode, múltiples DataNodes y un Dashboard, organizados bajo un modelo cliente-servidor.
+El sistema está compuesto por un NameNode, múltiples DataNodes y un Dashboard, organizados bajo un modelo Cliente-Servidor.
+<img width="1083" height="482" alt="Arquitectura del Sistema" src="https://github.com/user-attachments/assets/46bf50f1-f339-4c78-9671-fd44092c4913" />
+
 
 # Protocolos y APIs
 Se utiliza el protocolo HTTP con FastAPI para exponer las APIs de interacción entre el cliente, el NameNode y los DataNodes.
