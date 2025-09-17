@@ -94,3 +94,4 @@ La implementación se realizó con Docker y Docker Compose, lo que facilita el d
 * La ausencia de replicación implica que la caída de un DataNode conlleva la pérdida de los bloques allí almacenados.
 
 # Video
+[GridDFS](https://www.canva.com/design/DAGzM6hWA3Y/r3bw9rGaBSCZeqNEzOkjhQ/edit?utm_content=DAGzM6hWA3Y&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
