@@ -57,6 +57,33 @@ Los archivos se dividen en bloques de tamaño configurable y se distribuyen en l
 La implementación se realizó con Docker y Docker Compose, lo que facilita el despliegue, la orquestación de contenedores y la escalabilidad del sistema.
 
 # Pruebas
+**1. mkdir:**    
+<img width="904" height="85" alt="image" src="https://github.com/user-attachments/assets/950f8678-cc6c-44c4-b6bf-f3ebc25f2585" />
+  
+**2. put:**
+* **Tamaño (prueba.txt):** 360 bytes.
+* **Tamaño (bloque):** 100 bytes.
+* **Resultado:** 4 bloques en diferentes DataNodes.
+<img width="902" height="167" alt="image" src="https://github.com/user-attachments/assets/b705d2a8-f8b4-409e-bdc8-f9bdfce6e4ca" />    
+
+**3. get:**    
+* **Confiable (hash):** [OK] Trusted file.
+<img width="906" height="106" alt="image" src="https://github.com/user-attachments/assets/251b4790-81cb-4a0e-9556-e6a6f6825133" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/083df243-7b4c-4a1d-8724-9fdfc5e3246d" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/38c0a92a-aeed-4f2e-860c-8d3eead4f86e" />
+
+  
+**4. ls:**
+* **Nota:** El número en corchetes indica el id.
+<img width="903" height="146" alt="image" src="https://github.com/user-attachments/assets/c669b115-726c-4761-a298-208d2362abe5" />    
+
+**5. rm:**    
+<img width="901" height="63" alt="image" src="https://github.com/user-attachments/assets/ad2016d7-816c-42bf-bebf-2e253a316c9a" />     
+
+**6. rmdir:**    
+<img width="900" height="65" alt="image" src="https://github.com/user-attachments/assets/8ba4bdff-3334-439d-9100-9653d36c9d28" />
+
+
 
 # Análisis de Resultados
 * La distribución Round-Robin balanceó eficientemente la carga entre los DataNodes.
