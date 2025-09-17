@@ -31,9 +31,10 @@ Los sistemas de archivos centralizados presentan limitaciones en cuanto a escala
 El sistema ofrece dos interfaces principales: **CLI** y **Dashboard**:
 
 ### Funcionalidades en el CLI:
-* **1. Crear carpetas (mkdir):** Permite organizar archivos en carpetas.
-* **2. Cargar archivos (put):** Permite cargar archivos desde la carpeta Proyecto-1-tt. El usuario puede definir el tamaño de los bloques y asignar el archivo a una carpeta existente o a la carpeta raíz (root), creada automáticamente al iniciar el servidor.
+* **Crear carpetas (mkdir):** Permite organizar archivos en carpetas.
+* **Cargar archivos (put):** Permite cargar archivos desde la carpeta Proyecto-1-tt. El usuario puede definir el tamaño de los bloques y asignar el archivo a una carpeta existente o a la carpeta raíz (root), creada automáticamente al iniciar el servidor.
 * **Recuperar archivos (get):** Descarga un archivo en la carpeta Proyecto-1-tt a partir de su id y un nombre personalizado. El sistema valida la confiabilidad mediante verificación de hash.
+* **Listar contenido (ls):** Muestra el contenido de una carpeta (archivos y subcarpetas).
 * **Eliminar archivos (rm):** Borra un archivo a partir de su id.
 * **Eliminar carpetas (rmdir):** Elimina una carpeta a partir de su id.
 
